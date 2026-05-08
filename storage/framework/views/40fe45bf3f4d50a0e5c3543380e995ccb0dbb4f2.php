@@ -1,0 +1,1 @@
+<?php /**PATH D:\laragon\laragon\www\warehouse-wms-fixed\warehouse-wms\vendor\rappasoft\laravel-livewire-tables\resources\views/stubs/custom.blade.php ENDPATH**/ ?>
